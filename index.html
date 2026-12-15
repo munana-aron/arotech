@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aro Tech - Technology for a Smarter Future</title>
+<meta name="description" content="Aro Tech builds websites, business systems and digital tools forbusinesses.">
+<meta name="keywords" content="Aro Tech, web development, business system, BMY, Aro Business">
+<link rel="icon" href="image/log.jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+  body{background:#fff;color:#0A1F44}
+  header{background:#0A1F44;color:#fff;padding:16px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20}
+  header b{font-size:22px} header b span{color:#38BDF8}
+  nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
+  .btn{background:#38BDF8;color:#0A1F44;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:600;display:inline-block}
+  .hero{background:linear-gradient(rgba(10,31,68,0.85),rgba(10,31,68,0.85)),url('bg1.jpg');background-size:cover;background-position:center;color:#fff;padding:60px 8%;text-align:center}
+  .hero small{color:#38BDF8;letter-spacing:2px;font-weight:600}
+  .hero h1{font-size:44px;margin:15px 0;line-height:1.15; text-shadow:0 2px 1opx rgba(0,0,0,0.6);  }
+  .hero p{color:#e2e8f0;max-width:620px;margin:0 auto 20px}
+  .hero img{width:100%;max-width:750px;border-radius:16px;margin:25px auto;display:block;border:3px solid #38BDF8}
+  .btn2{background:#fff;color:#0A1F44;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600;margin-left:10px;display:inline-block}
+  section{padding:60px 8%}
+  h2{text-align:center;font-size:30px;margin-bottom:10px}
+  .sub{text-align:center;color:#64748b;margin-bottom:35px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{border:1px solid #e2e8f0;border-radius:14px;padding:25px;background:#fff;box-shadow:0 4px 15px rgba(0,0,0,0.05)}
+  .card img{width:100%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:12px}
+  .card h3{margin:10px 0 8px}
+  .card p{color:#64748b;font-size:14px;line-height:1.6}
+  .icon{width:50px;height:50px;background:#e0f2fe;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px}
+  .price{border:2px solid #38BDF8 !important;text-align:center}
+  .price h3{color:#0A1F44}
+  .price .amt{font-size:32px;font-weight:800;color:#0A1F44;margin:10px 0}
+  .testi{background:#f8fafc}
+  .about{background:linear-gradient(rgba(10,31,68,0.88),rgba(10,31,68,0.88)),url('bg2.jpg');background-size:cover;background-position:center;color:#fff}
+  .about p{color:#cbd5e1;line-height:1.7}
+  input,textarea,select{width:100%;padding:12px;border:1px solid #e2e8f0;border-radius:8px;margin-bottom:12px;font-family:'Poppins'}
+  .faq details{border:1px solid #e2e8f0;border-radius:10px;padding:15px;margin-bottom:10px;max-width:700px;margin-left:auto;margin-right:auto}
+  .faq summary{font-weight:600;cursor:pointer}
+  footer{background:#0A1F44;color:#fff;padding:40px 8%;text-align:center}
+  footer p{color:#94a3b8;font-size:14px;margin-top:10px}
+  .wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:30;box-shadow:0 4px 15px rgba(0,0,0,0.3)}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px} nav{display:none}}
+  .products-bg{
+  background-size:cover;
+  background-position:center;
+  animation: runBg 15s infinite;
+}
+.products-bg .card{
+  background: rgba(172, 218, 230, 0.85) !important;
+}
+@keyframes runBg{
+  0%{ background-image:linear-gradient(rgba(10,31,68,0.35), rgba(10,31,68,0.35)), url('image/IMG-20261215-WA0001.jpg'); }
+  33%{ background-image:linear-gradient(rgba(10,31,68,0.35), rgba(10,31,68,0.35)), url('image/IMG-20261215-WA0002.jpg'); }
+  66%{ background-image:linear-gradient(rgba(237, 241, 248, 0.85), rgba(10,31,68,0.35)), url('image/IMG-20261215-WA0003.jpg'); }
+  100%{ background-image:linear-gradient(rgba(10,31,68,0.35), rgba(10,31,68,0.35)), url('image/IMG-20261215-WA0004.jpg');}
+}
+</style>
+</head>
+<body>
+
+<header><img src="image/log.jpeg" style="width:45px;height:45px;border-radius:10px;vertical-align:middle"><b>Aro <span>Tech</span></b><nav><a href="#">Home</a>
+    <a href="#projects">Projects</a><a href="#services">Services</a>
+    <a href="#contact">Contact</a></nav><a class="btn" href="#contact">Get in Touch</a></header>
+
+<div class="hero">
+  <small>ARO TECH —,</small>
+  <h1>Technology for a<br>Smarter Future.</h1>
+  <p>We build websites, business systems and digital tools for businesses — simple, affordable,
+     and built to work on phone and PC.</p>
+  
+  <a class="btn" href="#projects">See Our Projects</a>
+  <a class="btn2" href="#contact">Get in Touch</a>
+</div>
+
+<section id="projects" class="products-bg" ><h2>Products That Work For You</h2><p class="sub">Simple tools that help your business grow.</p>
+<div class="grid">
+<div class="card"><div class="icon">📊</div>><h3>Aro Business</h3><p>Manage stock, sales, customers and reports in one place.
+     Built for Ugandan shops.</p><br><a class="btn" href="#">Open →</a></div>
+<div class="card"><div class="icon">🤖</div><h3>Aro AI</h3><p>Your smart assistant for business and everyday work.</p><br><a class="btn" href="#">Open →</a></div>
+<div class="card"><div class="icon">🛒</div><h3>Aro Shops</h3><p>Simple websites for shops to sell online and receive orders on WhatsApp.</p><br><a class="btn" href="#">Open →</a></div>
+</div></section>
+
+<section id="services" style="background:#f8fafc"><h2>What We Do</h2><p class="sub">Everything your business needs to go digital.</p>
+<div class="grid">
+<div class="card"><div class="icon">💻</div><h3>Web Development</h3><p>Fast, modern websites for businesses that work perfectly on phone.</p></div>
+<div class="card"><div class="icon">📊</div><h3>Business Systems</h3><p>Stock, sales & finance systems to stop using paper books.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>IT Support</h3><p>Setup, maintenance and training — we don't leave you alone.</p></div>
+</div></section>
+
+<section class="testi"><h2>What Customers Say</h2><p class="sub">Real feedback from businesses we help.</p>
+<div class="grid">
+<div class="card"><p>"Aro Tech made my shop easy to manage. I now know my daily sales without opening 
+    books."</p><h3>— Shop Owner, Kampala</h3></div>
+<div class="card"><p>"My website looks professional and customers now find me 
+     Google and WhatsApp."</p><h3>— supermarket, Kenya</h3></div>
+<div class="card"><p>"Fast support, affordable price, and they trained my staff.
+     Highly recommended."</p><h3>— Pharmacy Owner, India</h3></div>
+</div></section>
+
+<section class="about"><div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;max-width:1000px;margin:0 auto">
+<div style="background:#122A5A;border-radius:16px;padding:25px;text-align:center">
+    <small style="color:#38BDF8">— OUR TEAM</small><img src="image/founder.jpeg" 
+    style="width:100%;height:290px;object-fit:contain;object-position: center; border-radius:12px;margin:15px 0"><h3>MUNANA ARON</h3>
+    <p style="color:#94a3b8">Founder & Developer</p></div>
+<div><small style="color:#38BDF8">— ABOUT US</small><h2 style="text-align:left">Making Technology Work <span style="color:#38BDF8">For You.</span></h2><p>Aro Tech is a growing technology brand focused on making digital tools more useful, accessible and easy to understand for Ugandan businesses.</p><br><p>✓ Modern and user-friendly designs<br>✓ Mobile-friendly experiences<br>✓ Practical and creative solutions</p></div>
+</div></section>
+
+<section class="faq"><h2>Frequently Asked Questions</h2><p class="sub">Quick answers before you contact us.</p>
+<details><summary>How long does a website take?</summary><p style="margin-top:10px;color:#64748b">Small website: 3-7 days. Full business system: 2-4 weeks.</p></details>
+<details><summary>Do you work outside Kampala?</summary><p style="margin-top:10px;color:#64748b">Yes, we work online all over Uganda via WhatsApp and Zoom.</p></details>
+<details><summary>Can I pay in installments?</summary><p style="margin-top:10px;color:#64748b">Yes. 50% to start, 50% after delivery. Monthly plans also available.</p></details>
+</section>
+
+<section id="contact" style="padding:50px 20px;text-align:center;background:#0B2247">
+  <h2 style="color:white;font-size:30px">Let's Build Something <span style="color:#38BDF8">Great.</span></h2>
+  <p style="color:#94A3B8">Tell me your idea — I will reply on WhatsApp within a few hours.</p>
+
+  <div style="display:flex;gap:20px;flex-wrap:wrap;justify-content:center;max-width:800px;margin:25px auto;text-align:left">
+    
+    <form style="background:white;border-radius:16px;padding:25px;flex:1;min-width:280px">
+  <label style="font-weight:bold">Your Name</label><br>
+  <input id="cName" placeholder="e.g. John" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:8px 0 15px"><br>
+
+  <label style="font-weight:bold">Your Email</label><br>
+  <input id="cEmail" type="email" placeholder="e.g. ohn@gmail.com" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:8px 0 15px"><br>
+
+  <label style="font-weight:bold">What do you need?</label><br>
+  <select id="cService" style="width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:8px 0 15px">
+    <option>Website Design</option>
+    <option>Poster / Graphics</option>
+    <option>Video Editing</option>
+    <option>IT Support</option>
+    <option>Other</option>
+  </select><br>
+
+  <label style="font-weight:bold">Your Message</label><br>
+  <textarea id="cMsg" placeholder="I want a website for my shop..." style="width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:8px 0 15px;height:80px"></textarea><br>
+
+  <button type="button" onclick="sendToWhatsApp()" style="width:100%;background:#25D366;color:white;padding:14px;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer;margin-bottom:10px">💬 Send on WhatsApp</button>
+  <button type="button" onclick="sendToEmail()" style="width:100%;background:#0A1F44;color:white;padding:14px;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer">📧 Send via Email</button>
+</form>
+
+    
+    <div style="background:#102A5C;border-radius:16px;padding:25px;flex:1;min-width:280px">
+      <h3 style="color:white;margin-top:0">Contact Info</h3>
+      <p style="color:#CBD5E1">📍 East Africa, Africa</p>
+      <p style="color:#CBD5E1">💬 WhatsApp: +256 740406057</p>
+      <p style="color:#CBD5E1">📧 aronmunana2002@gmail.com</p>
+      <p style="color:#CBD5E1">🕐 Mon - sun, 8am - 8pm</p>
+      <hr style="border-color:#1E3A6A">
+      <p style="color:white;font-weight:bold">Follow Aro Tech</p>
+      <p style="color:white">💬 📸 🎵 f 𝕏</p>
+      <a href="https://wa.me/256740406057" style="display:inline-block;background:#25D366;color:white;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Chat Now</a>
+    </div>
+  </div>
+</section>
+
+
+<footer style="padding:30px 20px;text-align:center;background:#081A38">
+  <b style="color:white;font-size:22px">Aro <span style="color:#38BDF8">Tech</span></b>
+  <p style="color:#94A3B8;margin:10px 0">| Email: aronmunana2002@gmail.com</p>
+  
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:15px 0">
+    <a href="https://wa.me/256740406057" style="background:#25D366;color:white;padding:10px 20px;
+    border-radius:25px;text-decoration:none;font-weight:bold">💬 </a>
+    <a href="https://www.instagram.com/aro.shots?evlk=MTNvN3RsanR3a2Y4MA==" style="background:#E1306C;
+    color:white;padding:10px 20px;border-radius:25px;text-decoration:none;font-weight:bold">📸 </a>
+    <a href="https://www.tiktok.com/@finance.tosave?_r=1&_d=ef3bi1fc96i4c6&sec_uid=MS4wLjABAAAAgOv12QwzZnIt-S5BDpSX_
+    EdVsRnWNwETwJIZ6poU_UHxjvwauNxZtiViUtd_Vgl-&share_author_id=7680097287616726038&sharer_language=en&source=h5_m&u_code=f5aak4ami0m33c&timestamp=1797339057&user_id=7680097287616726038&sec_user_id=MS4wLjABAAAAgOv12QwzZnIt-S5BDpSX_EdVsRnWNwETwJIZ6poU_UHxjvwauNxZtiViUtd_Vgl-&item_author_type=1&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7716117500895528726&share_link_id=3ec042ba-618f-452d-9b52-c855773231f0&share_app_id=1233&ugbiz_
+    name=ACCOUNT&ug_btm=b8727%2Cb7360&social_share_type=5&enable_checksum=1" style="background:#000000;
+    color:white;padding:10px
+     18px;border-radius:25px;text-decoration:none;font-weight:bold">🎵 </a>
+  <a href="https://www.facebook.com/profile.php?id=61572864027514" style="background:#1877F2;color:white;padding:10px 
+  18px;border-radius:25px;text-decoration:none;font-weight:bold">f</a>
+  <a href="https://x.com/Munanawoqk" style="background:#000000;color:white;padding:10px 18px;
+  border-radius:25px;text-decoration:none;font-weight:bold">𝕏 X</a>
+  </div>
+
+  <p style="color:#94A3B8;font-size:13px;margin:0">© 2026 Aro Tech. All rights reserved.</p>
+</footer>
+<a class="wa" href="https://wa.me/256740406057" target="_blank">💬</a>
+<div id="aiBtn" onclick="toggleAI()" style="position:fixed;bottom:20px;right:20px;background:#38BDF8;color:white;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;cursor:pointer;z-index:999;box-shadow:0 4px 15px rgba(0,0,0,0.3)">🤖</div>
+
+<div id="aiBox" style="display:none;position:fixed;bottom:90px;right:20px;width:300px;max-width:90vw;background:white;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.3);z-index:999;overflow:hidden">
+  <div style="background:#0A1F44;color:white;padding:15px;font-weight:bold">🤖 Aro AI Assistant <span onclick="toggleAI()" style="float:right;cursor:pointer">✕</span></div>
+  <div id="aiChat" style="height:250px;overflow-y:auto;padding:15px;font-size:14px;color:#333">
+    <p style="background:#E0F2FE;padding:10px;border-radius:10px">Hi! I'm Aro AI. Ask me about services, prices or contact! 👋</p>
+  </div>
+  <div style="display:flex;padding:10px;border-top:1px solid #eee">
+    <input id="aiInput" placeholder="Type your question..." style="flex:1;padding:10px;border:1px solid #ddd;border-radius:8px">
+    <button onclick="askAI()" style="background:#38BDF8;color:white;border:none;padding:10px 15px;border-radius:8px;margin-left:5px;cursor:pointer">Send</button>
+  </div>
+</div>
+
+<script>
+
+function getData(){
+  return {
+    name: document.getElementById('cName').value,
+    email: document.getElementById('cEmail').value,
+    service: document.getElementById('cService').value,
+    msg: document.getElementById('cMsg').value
+  };
+}
+function sendToWhatsApp(){
+  var d = getData();
+  var text = "Hello Aro Tech! I'm " + d.name + " (" + d.email + "). I need: " + d.service + ". Message: " + d.msg;
+  window.open("https://wa.me/256740406057?text=" + encodeURIComponent(text), "_blank");
+}
+function sendToEmail(){
+  var d = getData();
+  var subject = "New Project: " + d.service + " - from " + d.name;
+  var body = "Name: " + d.name + "\nEmail: " + d.email + "\nService: " + d.service + "\n\nMessage:\n" + d.msg;
+  window.location.href = "mailto:aronmunana2002@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+}
+function toggleAI(){
+  var box = document.getElementById('aiBox');
+  box.style.display = box.style.display === 'none' ? 'block' : 'none';
+}
+function askAI(){
+  var input = document.getElementById('aiInput');
+  var chat = document.getElementById('aiChat');
+  var q = input.value.toLowerCase();
+  if(!q) return;
+  chat.innerHTML += '<p style="background:#0A1F44;color:white;padding:10px;border-radius:10px;text-align:right">'+input.value+'</p>';
+  var answer = "Great question! For that, please WhatsApp us on +256 740406057 and Aron will help you directly. Or email aronmunana2002@gmail.com";
+  if(q.includes('price') || q.includes('cost') || q.includes('much')) answer = "Our prices depend on the project. A simple website starts from affordable prices. WhatsApp +256 740406057 for a free quote!";
+  if(q.includes('service') || q.includes('do') || q.includes('offer')) answer = "We offer: 1) Web Development 2) IT Support 3) Digital Solutions 4) Graphics & Video Editing. Which one do you need?";
+  if(q.includes('contact') || q.includes('whatsapp') || q.includes('email')) answer = "You can reach us on WhatsApp +256 740406057 or Email aronmunana2002@gmail.com. We are in Kampala, Uganda.";
+  if(q.includes('location') || q.includes('where')) answer = "We are based in Uganda. We work with clients everywhere via WhatsApp!";
+  if(q.includes('hello') || q.includes('hi') || q.includes('hey')) answer = "Hello! 👋 Welcome to Aro Tech. How can I help you today? Ask about services or prices.";
+  setTimeout(function(){
+    chat.innerHTML += '<p style="background:#E0F2FE;padding:10px;border-radius:10px">'+answer+'</p>';
+    chat.scrollTop = chat.scrollHeight;
+  }, 500);
+  input.value = '';
+}
+
+
+
+function makeMovable(btnId){
+  var btn = document.getElementById(btnId);
+  if(!btn) return;
+  var isDragging = false, moved = false, startX, startY, startLeft, startTop;
+
+  function startDrag(e){
+    isDragging = true; moved = false;
+    var touch = e.touches ? e.touches[0] : e;
+    startX = touch.clientX; startY = touch.clientY;
+    startLeft = btn.offsetLeft; startTop = btn.offsetTop;
+    btn.style.transition = 'none';
+    btn.style.cursor = 'grabbing';
+  }
+  function doDrag(e){
+    if(!isDragging) return;
+    var touch = e.touches ? e.touches[0] : e;
+    var newLeft = startLeft + (touch.clientX - startX);
+    var newTop = startTop + (touch.clientY - startY);
+    if(Math.abs(touch.clientX - startX) > 5 || Math.abs(touch.clientY - startY) > 5) moved = true;
+    newLeft = Math.max(0, Math.min(window.innerWidth - 60, newLeft));
+    newTop = Math.max(0, Math.min(window.innerHeight - 60, newTop));
+    btn.style.left = newLeft + 'px';
+    btn.style.top = newTop + 'px';
+    btn.style.right = 'auto';
+    btn.style.bottom = 'auto';
+    
+    if(btnId === 'aiBtn'){
+      var box = document.getElementById('aiBox');
+      if(box){
+        box.style.left = newLeft + 'px';
+        box.style.top = (newTop - 340) + 'px';
+        box.style.right = 'auto';
+        box.style.bottom = 'auto';
+      }
+    }
+  }
+  function endDrag(){
+    isDragging = false;
+    btn.style.cursor = 'grab';
+    
+    localStorage.setItem(btnId + '_left', btn.style.left);
+    localStorage.setItem(btnId + '_top', btn.style.top);
+  }
+
+  btn.addEventListener('mousedown', startDrag);
+  btn.addEventListener('touchstart', startDrag);
+  document.addEventListener('mousemove', doDrag);
+  document.addEventListener('touchmove', doDrag);
+  document.addEventListener('mouseup', endDrag);
+  document.addEventListener('touchend', endDrag);
+
+  
+  btn.addEventListener('click', function(e){
+    if(moved) e.preventDefault(), e.stopPropagation();
+  }, true);
+
+  
+  var savedLeft = localStorage.getItem(btnId + '_left');
+  var savedTop = localStorage.getItem(btnId + '_top');
+  if(savedLeft && savedTop){
+    btn.style.left = savedLeft;
+    btn.style.top = savedTop;
+    btn.style.right = 'auto';
+    btn.style.bottom = 'auto';
+  }
+}
+
+makeMovable('waBtn'); 
+makeMovable('aiBtn'); 
+</script>
+</body>
+</html>
